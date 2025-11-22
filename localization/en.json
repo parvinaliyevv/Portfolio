@@ -1,0 +1,144 @@
+{
+    "pages": {
+        "home": {
+            "about": {
+                "title": "Hi, I'm Parvin Aliyev",
+                "description": "I am a backend developer. I design application architecture, establish effective communication between the frontend and backend, and work well both in a team and in a leadership role. I have experience building server-side solutions for web, mobile, desktop, and game applications"
+            },
+            "featured": {
+                "title": "Featured Projects",
+                "description": "Check out some of my recent mobile applications",
+                "projects": {
+                    "first": {
+                        "description": "A mobile adaptation of the classic Mafia board game, developed by our team. The application uses a real-time client/server model over TCP/UDP and is built with Actor and Onion architecture. All components operate asynchronously and are fully protected against race conditions.\n\nPlayers can create rooms or join existing ones, invite friends, and gather online participants. The game includes a wide variety of roles that are randomly assigned to players. Beyond gameplay, users can add friends, chat with them, manage or remove contacts, and customize both their profile and game settings"
+                    },
+                    "second": {
+                        "description": "An application similar to Netflix, developed by our team. Users can watch movies and TV shows, add them to favorites, search by genres, actors, or titles, and check upcoming releases. Profile settings include changing the avatar, password, and other personal preferences. For TV shows, users can browse seasons and episodes, and watch trailers.\n\nAn admin panel is available for managing content: adding or removing movies and series, and controlling all key aspects of the platform"
+                    }
+                }
+            },
+            "technologies": {
+                "title": "My Technologies"
+            }
+        },
+        "projects": {
+            "title": "Projects",
+            "description": "Choose a category to explore my works"
+        }
+    },
+    "footer": {
+        "contact": {
+            "title": "Ready for New Challenges and Partnership",
+            "description": "I am open to discussing job offers, as well as collaborating on interesting technical projects. Get in touch with me to start a discussion"
+        },
+        "copyright": "All rights reserved"
+    },
+    "ui": {
+        "learnMore": "Learn More",
+        "viewProjects": "View Projects",
+        "viewDetails": "View Details",
+        "mobileApp": "Mobile App",
+        "mobileApps": "Mobile Apps",
+        "webApp": "Web App",
+        "webApps": "Web Apps",
+        "desktopApp": "Desktop App",
+        "desktopApps": "Desktop Apps",
+        "projectOverview": "Project Overview",
+        "usedTechnologies": "Technologies Used",
+        "projectDetails": "Project Details",
+        "role": "Role",
+        "type": "Type",
+        "url": "Link",
+        "status": "Status",
+        "open": "Open",
+        "noUrl": "Not Available",
+        "completed": "Completed",
+        "testing": "In Testing"
+    },
+    "projects": {
+        "1": {
+            "short": "A cross-platform real-time Mafia game (iOS/Android) built on Flutter and .NET Core, featuring Actor/Onion architecture, Docker/Nginx deployment, and TCP/UDP networking",
+            "description": "Mafia Classic is a team-developed mobile adaptation of the classic Mafia board game, implemented using the cross-platform framework Flutter (for iOS/Android). The backend is built on .NET Core 10 (C#) and hosted on a VPS, leveraging Docker for containerization and Nginx as a reverse proxy. The project demonstrates advanced architecture: Onion Architecture for structure and Actor Architecture for handling high-load real-time interactions via TCP/UDP. Login and registration are handled via OAuth 2.0 (Google/Apple ID) using JWT tokens.\n\nThe project actively applies SOLID principles, along with the Repository, Strategy, and Command patterns, with logging via Serilog, underscoring a professional approach to code quality and scalability. Data is stored in PostgreSQL. Players can create rooms, manage a wide set of roles, and utilize social features (friends, chat)."
+        },
+        "2": {
+            "short": "A mobile streaming service (Android/Java) with ASP.NET Core API, featuring Onion/CQRS architecture, JWT authentication, and Azure/AWS S3 integration",
+            "description": "NovaStream v1 is a team-developed web project simulating a major streaming platform (Netflix). The client application is implemented in Java for Android and communicates with the backend via a secure HTTPS ASP.NET Core API. The architecture is based on Onion Architecture principles and utilizes the CQRS Pattern. The app allows users to view movies/series, add content to favorites, perform flexible searches by genre/actor, and manage their profile (including password reset via SMTP).\n\nThe authentication system relies on JWT tokens (access/refresh). Data is stored in MSSQL, with Redis used for high-speed caching. Images are stored in Azure Blob Storage, and videos are managed via AWS S3. The project showcases professional development practices: Mapster for mapping, Fluent Validation for data checks, and Serilog for logging. All content management is handled through a separate Desktop Admin Panel (see the desktop portfolio section)."
+        },
+        "3": {
+            "short": "The updated streaming service (Amazon Prime UI/UX) supporting dubbing and subtitles, built with Onion/CQRS architecture",
+            "description": "NovaStream v2 is an updated version of the streaming platform that retains its complex underlying architecture but features a completely redesigned UI/UX, now visually resembling Amazon Prime. The client application is implemented in Java for Android and communicates with the secure HTTPS ASP.NET Core API. Key new features include advanced playback capabilities: support for video dubbing and subtitles.\n\nThe architecture is based on Onion Architecture principles and utilizes the CQRS Pattern. The authentication system relies on JWT tokens. Data is stored in MSSQL with caching via Redis. Media files are managed through Azure Blob Storage and AWS S3. The project showcases professional practices, including Mapster, Fluent Validation, and Serilog, with content management handled via a separate administrative panel."
+        },
+        "1001": {
+            "short": "A scalable eCommerce API built on ASP.NET Core, featuring Onion/CQRS architecture, JWT authentication, and Azure Blob integration",
+            "description": "A web project built on ASP.NET Core API, functioning as a full-fledged backend for an eCommerce platform with UI via Swagger. The architecture follows Onion Architecture principles, utilizing CQRS and the Repository Pattern to ensure cleanliness, testability, and maintainability. Core functions for content management (categories, products, orders, clients) are fully implemented, along with secure user authentication using JWT and robust hashing (SHA-256).\n\nThe project demonstrates a professional approach to code quality, including Unit Testings and logging via Serilog. EF Core is used for MSSQL interaction, and Azure Blob Storage is integrated for media files. Data validation is implemented via Fluent Validation, with DTO and model mapping handled by Mapster, collectively showcasing skills in developing scalable and secure APIs."
+        },
+        "1002": {
+            "short": "A full-featured eCommerce project on ASP.NET Core MVC, with Identity authentication, role management, and an admin CRUD panel",
+            "description": "A web project built on ASP.NET Core MVC with a base template design, simulating the functionality of a typical eCommerce site. It features a robust user authentication and authorization system utilizing ASP.NET Core Identity. The project demonstrates clear role separation: client access (product viewing, cart, simulated purchase) and an administrator panel (managing categories, products, images, and tag relations). All data interaction, including role management, is handled via Entity Framework Core (EF Core) with MSSQL."
+        },
+        "1003": {
+            "short": "A browser puzzle game implemented in Vanilla JavaScript and jQuery, featuring hint functionality, smooth animations, and two difficulty levels",
+            "description": "A browser-based puzzle game for assembling an image from pieces, implemented using HTML, CSS, Vanilla JavaScript, and jQuery. The project showcases clean layout and stable, bug-free logic. It features two difficulty levels, a hint mode, and smooth animations for an interactive and polished user interface."
+        },
+        "1004": {
+            "short": "An interactive quiz built on Vanilla JS/jQuery, featuring dynamic question loading from JSON and visual UX feedback",
+            "description": "An interactive web quiz implemented using HTML, CSS, Vanilla JavaScript, and jQuery. The project features a clean design, smooth animations powered by jQuery, and intuitive logic. Questions are dynamically loaded from a JSON file, ensuring content flexibility. Users can select and answer questions in any order using navigation 'dots', and upon submission, UX color highlighting displays correct and incorrect choices."
+        },
+        "1005": {
+            "short": "A web project built on ASP.NET Core MVC, showcasing proficiency in Razor Pages, routing, and server-side structure",
+            "description": "A web project developed using ASP.NET Core MVC with Razor Pages. The site features a simple, clean design and includes core sections: Home, About, Ratings, Contact, and others. The project demonstrates strong command of the MVC architecture, routing, working with Razor templates, and server-side content organization. The application is lightweight and responsive, focusing on clean structure and functionality."
+        },
+        "1006": {
+            "short": "A full CRUD application built on ASP.NET Core MVC, showcasing integration with MSSQL and Entity Framework Core",
+            "description": "A web project built on ASP.NET Core MVC with a clean, user-friendly interface, demonstrating the full data lifecycle (CRUD): creating, reading, updating, and deleting car information. All data is stored in an MSSQL database, with interaction handled via Entity Framework Core (EF Core). The project showcases the ability to organize client-server interaction using Razor Pages, work with EF Core, forms, validation, and maintain a structured application architecture."
+        },
+        "1007": {
+            "short": "A two-player Pong game implemented in Vanilla JavaScript, featuring complete ball physics and collision logic",
+            "description": "A simple and fast two-player Ping Pong (Pong) game, implemented in the browser using HTML, CSS, and Vanilla JavaScript. All game logic, including collision handling, scoring, and dynamic changes to ball rebound/speed, is implemented purely in Vanilla JS. The game supports two-player control via W/A/S/D and arrow keys."
+        },
+        "1008": {
+            "short": "An adaptive single-page website with a modern design, fully implemented using the Bootstrap framework",
+            "description": "A single-page static website featuring a modern design, developed using HTML and CSS. The project demonstrates the ability to create clean, structured code and implement a visually appealing interface. The key feature is the use of the Bootstrap framework, which ensures a fully adaptive design for correct display on both mobile and desktop devices."
+        },
+        "1009": {
+            "short": "An adaptive single-page website with a modern design, showcasing HTML, CSS, and Media Queries skills",
+            "description": "A single-page static website featuring a modern design, developed using HTML and CSS. The project demonstrates the ability to create clean, structured code and implement a visually appealing interface. A key feature is the use of media queries, ensuring the site's adaptive display on both mobile and desktop devices."
+        },
+        "1010": {
+            "short": "A simple single-page website showcasing foundational HTML and CSS layout skills",
+            "description": "A single-page static website developed using HTML and CSS. This project serves to demonstrate fundamental skills in web page layout, structuring, and styling with cascading style sheets."
+        },
+        "1011": {
+            "short": "A classic Breakout arcade game fully implemented in Vanilla JavaScript, focusing on ball physics and core game mechanics",
+            "description": "A classic arcade game, Breakout, fully implemented using vanilla JavaScript with HTML and CSS. The project showcases strong client-side logic development skills, including ball physics, platform control, and collision detection with bricks."
+        },
+        "2001": {
+            "short": "An enterprise-level admin panel featuring Azure/AWS integration, Dependency Injection, and complex CRUD for a media platform",
+            "description": "A desktop application in C# and WPF developed as a full-featured administrative panel for content management of the NovaStream mobile platform. The architecture is built on MVVM principles using Dependency Injection (DI) and EF Core for working with MSSQL, ensuring corporate reliability, scalability, and easy system maintenance. The interface, enhanced with custom messageboxes, is created to maximize convenience and simplify the administrator's work.\n\nThe project implements full CRUD functionality for all key entities, including movies, series, genres, episodes, actors, directors, and other elements, handling all their complex relationships and ensuring high-level data validation. Key functionality includes direct integration with cloud storage services Azure Blob Storage and AWS S3 for streaming upload of media files, with the process visually represented by round progress bars."
+        },
+        "2002": {
+            "short": "A reliable file transfer system for files of any size between client and server via TCP protocol",
+            "description": "A desktop application developed in C# that implements reliable file transfer between a client and a server via the TCP protocol.\n\nThe project is built on a Client/Server architecture: the client module is implemented in WPF using the MVVM pattern for clean logic separation and a user-friendly interface, while the server part is a console application.\n\nThe application demonstrates skills in reliable data stream handling and network connection processing via TCP, ensuring the transfer of files of any size with subsequent saving on the server side. The interface allows the user to quickly select files and track the sending process."
+        },
+        "2003": {
+            "short": "A tool for real-time remote process management and PC activity monitoring via TCP connection",
+            "description": "A desktop application developed in C# using WPF, designed for remote control of another client device via IP using the TCP protocol.\n\nThe project demonstrates a Client/Client architecture, where one application acts as the controlling node and the other as the command-receiving node. This allows for real-time management of processes on a remote machine, including launching applications (e.g., Notepad), terminating processes, and monitoring activity.\n\nAt its core lies the MVVM pattern, providing clean logic separation and a modern, interactive interface. The application demonstrates reliable network interaction via TCP, including command processing and response handling between clients."
+        },
+        "2004": {
+            "short": "A real-time screen sharing application utilizing hybrid TCP/UDP data transmission for low latency",
+            "description": "A desktop application in C# and WPF developed for remote real-time server screen display, similar to screen sharing functionality.\n\nThe project is built on a Client/Server architecture. The client connects to the server via IP and receives a streaming transmission of screen images. To ensure efficient real-time performance, a hybrid networking approach is used: TCP/UDP.\n\nThe application demonstrates skills in streaming graphic data, including compression and rapid image updates on the client side. The MVVM architecture ensures clean logic separation and a modern, convenient interface for monitoring a remote desktop."
+        },
+        "2005": {
+            "short": "A full-featured WPF recreation of the classic Minesweeper using recursion, animations, and MVVM",
+            "description": "A desktop implementation of the classic Minesweeper game, developed in C# using WPF. The game includes full functionality: flags, timer, bomb counter, and flexible difficulty levels (Easy, Normal, Hard, Custom).\n\nThe project is based on the MVVM architectural pattern, which ensures a clean separation of game logic from the user interface (UI), demonstrating skills in creating maintainable and structured solutions. The implementation of the core mechanics, including the logic for opening groups of cells, is executed using recursion. The game is enhanced with animations, sound effects, and popup windows upon victory or defeat, creating a complete gaming experience."
+        },
+        "2006": {
+            "short": "A T9 keyboard simulator implementing the Prefix Tree (Trie) algorithm for instant text prediction",
+            "description": "A desktop application developed in C# using WPF that simulates and implements the predictive text (T9) feature characteristic of classic keypad phones.\n\nThe project focuses on implementing and demonstrating the Prefix Tree (Trie) data structure. This structure is used for fast search and word suggestions as text is typed. When keys are pressed, the system automatically generates and suggests possible options based on words stored in the tree.\n\nAt its core lies the MVVM architectural pattern, ensuring a clean, structured, and maintainable architecture. The interface, designed in the style of a Nokia keypad phone, serves as a visual and interactive demonstrator of the T9 algorithm."
+        },
+        "2007": {
+            "short": "A desktop multimedia manager featuring a mobile-style gallery UI, built with WPF and MVVM architecture",
+            "description": "A desktop application developed in C# using WPF, designed for multimedia content management. It allows users to add images and videos to a separate catalog and then view them in a convenient gallery.\n\nThe project is based on the MVVM architectural pattern. This solution demonstrates skills in code organization and ensuring separation of logic from the user interface, which is key to creating maintainable desktop solutions."
+        }
+    }
+}

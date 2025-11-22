@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/logo/avicon-16x16.png">
+    <link rel="manifest" href="assets/logo/site.webmanifest">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>window.FontAwesomeConfig = { autoReplaceSvg: 'nest' };</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous"
+        referrerpolicy="no-referrer"></script>
+    <style>
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-sans antialiased">
+
+    <header id="header" class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="/Portfolio" class="flex items-center space-x-2 hover:opacity-80 transition">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">P</span>
+                    </div>
+                    <span class="text-xl font-semibold text-gray-900">Portfolio</span>
+                </a>
+
+
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2 text-sm">
+                        <button id="localization-az" class="px-3 py-1.5 text-gray-500 hover:text-primary transition"
+                            onclick="loadLocalization('az')">AZ</button>
+                        <span class="text-gray-300">|</span>
+                        <button id="localization-en"
+                            class="px-3 py-1.5 text-primary font-medium border-b-2 border-primary"
+                            onclick="loadLocalization('en')">EN</button>
+                        <span class="text-gray-300">|</span>
+                        <button id="localization-ru" class="px-3 py-1.5 text-gray-500 hover:text-primary transition"
+                            onclick="loadLocalization('ru')">RU</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="hero-section" class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div
+                            class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-6">
+                            <i class="fa-solid fa-code mr-2"></i>Back-End Developer
+                        </div>
+                        <div
+                            class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-6">
+                            <i class="fa-solid fa-code mr-2"></i>Team Lead
+                        </div>
+                        <h1 data-i18n="pages.home.about.title"
+                            class="text-5xl font-bold text-gray-900 mb-6 leading-tight"></h1>
+                        <p data-i18n="pages.home.about.description" class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        </p>
+                        <div class="flex flex-wrap gap-3 mb-8">
+                            <span class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">C#</span>
+                            <span class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">ASP.NET
+                                Core</span>
+                            <span
+                                class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">PosgtreSql</span>
+                            <span
+                                class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">MongoDb</span>
+                            <span
+                                class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">Microservices</span>
+                            <span class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">Onion
+                                Architecture</span>
+                            <span
+                                class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">Azure</span>
+                            <span class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">AWS</span>
+                            <span
+                                class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">Redis</span>
+                                <span
+                                class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">CI/CD</span>
+                            <span class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">Docker</span>
+                            <span class="px-4 py-2 bg-gray-100 text-gray-700 rounded-lg text-sm font-medium">Git</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <a href="projects.htm" data-i18n="ui.viewProjects"
+                                class="px-6 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition"></a>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center">
+                        <div class="relative">
+                            <div
+                                class="w-80 h-80 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-full absolute top-10 left-10">
+                            </div>
+                            <div class="w-72 h-72 overflow-hidden rounded-2xl relative z-10 shadow-2xl">
+                                <img src="assets/images/avatar.jpg" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured-projects" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 data-i18n="pages.home.featured.title" class="text-4xl font-bold text-gray-900 mb-4"></h2>
+                    <p data-i18n="pages.home.featured.description" class="text-xl text-gray-600"></p>
+                </div>
+
+                <div class="space-y-24">
+                    <div id="project-card-1" class="grid md:grid-cols-2 gap-12 items-center">
+                        <div class="relative">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10 rounded-3xl transform rotate-3">
+                            </div>
+                            <div class="relative bg-white p-8 rounded-3xl shadow-xl">
+                                <div class="w-72 h-[600px] mx-auto bg-gray-900 rounded-[3rem] p-3 shadow-2xl">
+                                    <div class="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative">
+                                        <img class="w-full h-full object-cover" src="assets/images/mafiaclassic-1x.jpg"
+                                            srcset="assets/images/mafiaclassic-1x.jpg 1x,
+                                             assets/images/mafiaclassic-2x.jpg 2x" />
+                                        <div class="absolute top-0 inset-x-0 pt-2 flex justify-center z-10">
+                                            <div class="w-24 h-4 bg-gray-900 rounded-full shadow-lg"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div data-i18n="ui.mobileApp"
+                                class="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
+
+                            </div>
+                            <h3 class="text-3xl font-bold text-gray-900 mb-4">Mafia Classic</h3>
+                            <p data-i18n="pages.home.featured.projects.first.description"
+                                class="text-lg text-gray-600 mb-6 leading-relaxed"></p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span
+                                    class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Flutter</span>
+                                <span class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Android</span>
+                                <span class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">IOS</span>
+                                <span class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">.NET Core</span>
+                                <span class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Actor
+                                    Architecture</span>
+                                <span
+                                    class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">TCP/UDP</span>
+                                <span
+                                    class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">PostgreSql</span>
+                                <span
+                                    class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">VPS</span>
+                                <span class="px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">OAuth
+                                    2.0</span>
+                            </div>
+                            <a href="project.htm?id=1" data-i18n="ui.learnMore"
+                                class="inline-flex items-center px-6 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition">
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div id="project-card-2" class="grid md:grid-cols-2 gap-12 items-center">
+                        <div class="order-2 md:order-1">
+                            <div data-i18n="ui.mobileApp"
+                                class="inline-block px-3 py-1 bg-secondary/10 text-secondary rounded-full text-sm font-medium mb-4">
+
+                            </div>
+                            <h3 class="text-3xl font-bold text-gray-900 mb-4">NovaStream</h3>
+                            <p data-i18n="pages.home.featured.projects.second.description"
+                                class="text-lg text-gray-600 mb-6 leading-relaxed"></p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span
+                                    class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Java</span>
+                                <span
+                                    class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Android</span>
+                                <span
+                                    class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">ASP.NET
+                                    Core</span>
+                                <span class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">JWT</span>
+                                <span class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Redis</span>
+                                <span
+                                    class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">MSSQL</span>
+                                <span
+                                    class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Azure</span>
+                                <span
+                                    class="px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">AWS
+                                    S3</span>
+                            </div>
+                            <a href="project.htm?id=2" data-i18n="ui.learnMore"
+                                class="inline-flex items-center px-6 py-3 bg-secondary text-white rounded-lg font-medium hover:bg-secondary/90 transition">
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+
+                        <div class="order-1 md:order-2 relative">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-primary/10 rounded-3xl transform -rotate-3">
+                            </div>
+
+                            <div class="relative bg-white p-8 rounded-3xl shadow-xl">
+                                <div class="w-72 h-[600px] mx-auto bg-gray-900 rounded-[3rem] p-3 shadow-2xl">
+
+                                    <div class="w-full h-full bg-white rounded-[2.5rem] overflow-hidden relative">
+
+                                        <img class="w-full h-full object-cover" src="assets/images/novastream_v1.jpg" />
+
+                                        <div class="absolute top-0 inset-x-0 pt-2 flex justify-center z-10">
+                                            <div class="w-24 h-4 bg-gray-900 rounded-full shadow-lg"></div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-16 bg-white">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 data-i18n="pages.home.technologies.title" class="text-3xl md:text-4xl font-bold text-center mb-12">
+                </h2>
+
+                <div class="max-w-5xl mx-auto space-y-4">
+
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">C#</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">ASP.NET
+                            Core</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">System
+                            Programming</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Network
+                            Programming</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">TCP/UDP</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">SignalR</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">JWT</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Git</span>
+                        <span class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Unit
+                            Testing</span>
+                        <span class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Cloud
+                            Infrastructure</span>
+                        <span class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">REST
+                            API</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">JSON</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">XML</span>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-3 pt-4">
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Docker</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Redis</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Nginx</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">RabbitMq</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">CI/CD</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">GitLab</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">GitHub
+                            Actions</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">GCP</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">AWS</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Azure</span>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-3 pt-4">
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">PosgtreSql</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">MongoDb</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">MSSQL</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">MySql</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">LiteDb</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Sqlite</span>
+                        <span class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">EF
+                            Core</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Dapper</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">ADO.NET</span>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-3 pt-4">
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Design
+                            Patterns</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">SOLID</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Microservices</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Clean
+                            Architecture</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Onion
+                            Architecture</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">N-Layer
+                            Architecture</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Actor
+                            Architecture</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">CQRS
+                            / Mediator</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Creational
+                            Patterns</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Structural
+                            Patterns</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-purple-50 text-purple-600 rounded-lg text-sm font-medium">Behavioral
+                            Patterns</span>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-3 pt-4">
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Dart</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Flutter</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">OOP</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Python</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">JavaScript</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">JQuery</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">HTML</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">CSS</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Bootstrap</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">Node.js</span>
+                        <span class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">IT
+                            Hardware</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">WinForm</span>
+                        <span
+                            class="tech-tag px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-sm font-medium">WPF</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="cta-section" class="py-10 bg-gradient-to-br from-primary to-secondary">
+            <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+                <h2 data-i18n="footer.contact.title" class="text-4xl font-bold text-white mb-6"></h2>
+                <p data-i18n="footer.contact.description" class="text-xl text-white/90 mb-8"></p>
+                <div class="flex flex-row items-center justify-center gap-4">
+                    <a href="https://github.com/parvinaliyevv"
+                        class="px-3 py-2 border-2 border-white text-white rounded-lg font-medium hover:bg-white/10 transition text-3xl">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/parvin-aliyev-3ab2b022b"
+                        class="px-3 py-2 border-2 border-white text-white rounded-lg font-medium hover:bg-white/10 transition text-3xl">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+                <div class="flex flex-col items-center text-white/90 space-y-2 pt-5 text-lg">
+                    <a href="tel:+994553756011"
+                        class="px-4 py-2 text-white rounded-lg font-medium hover:bg-white/10 transition">
+                        📞 +994 55 375 60 11
+                    </a>
+                    <a href="mailto:aliyevv_p@outlook.com"
+                        class="px-4 py-2 text-white rounded-lg font-medium hover:bg-white/10 transition">
+                        ✉️ aliyevv_p@outlook.com
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="bg-gray-900 text-gray-300 py-8">
+        <div class="border-gray-800 text-center text-sm">
+            <p>&copy; 2025 Parvin Aliyev. <span data-i18n="footer.copyright"></span>.</p>
+        </div>
+    </footer>
+
+    <script src="./js/i18n.js"></script>
+    <script>
+        async function initSite() {
+            await initLocalization();
+        }
+
+        initSite();
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,496 @@
+[
+    {
+        "id": 1,
+        "title": "Mafia Classic",
+        "role": "Team Lead / Back End",
+        "url": "",
+        "status": "Testing",
+        "cover": "assets/images/projects/mobile/Mafia Classic/home.jpg",
+        "images": [
+            "assets/images/projects/mobile/Mafia Classic/home.jpg",
+            "assets/images/projects/mobile/Mafia Classic/lobby.jpg",
+            "assets/images/projects/mobile/Mafia Classic/filter.jpg",
+            "assets/images/projects/mobile/Mafia Classic/create_game.jpg",
+            "assets/images/projects/mobile/Mafia Classic/room.jpg",
+            "assets/images/projects/mobile/Mafia Classic/game.jpg",
+            "assets/images/projects/mobile/Mafia Classic/voting.jpg",
+            "assets/images/projects/mobile/Mafia Classic/lobby.jpg",
+            "assets/images/projects/mobile/Mafia Classic/mafia_roles.jpg",
+            "assets/images/projects/mobile/Mafia Classic/civilian_roles.jpg",
+            "assets/images/projects/mobile/Mafia Classic/settings.jpg"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "Flutter",
+            ".NET Core",
+            "IOS",
+            "Android",
+            "C#",
+            "OAuth 2.0",
+            "PostgreSql",
+            "TCP/UDP",
+            "Nginx",
+            "Docker",
+            "VPS",
+            "JWT",
+            "Serilog",
+            "Actor Architecture",
+            "Onion Architecture",
+            "SOLID",
+            "Repository Pattern",
+            "Strategy Pattern",
+            "Command Pattern"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "NovaStream v1",
+        "role": "Team Lead / Back End",
+        "url": "",
+        "status": "Completed",
+        "cover": "assets/images/projects/mobile/NovaStream v1/intro.jpg",
+        "images": [
+            "assets/images/projects/mobile/NovaStream v1/intro.jpg",
+            "assets/images/projects/mobile/NovaStream v1/home.jpg",
+            "assets/images/projects/mobile/NovaStream v1/short.jpg",
+            "assets/images/projects/mobile/NovaStream v1/trailer.jpg",
+            "assets/images/projects/mobile/NovaStream v1/episodes.jpg",
+            "assets/images/projects/mobile/NovaStream v1/video4.jpg",
+            "assets/images/projects/mobile/NovaStream v1/search.jpg",
+            "assets/images/projects/mobile/NovaStream v1/genre.jpg",
+            "assets/images/projects/mobile/NovaStream v1/soon.jpg",
+            "assets/images/projects/mobile/NovaStream v1/settings.jpg",
+            "assets/images/projects/mobile/NovaStream v1/edit.jpg",
+            "assets/images/projects/mobile/NovaStream v1/delete.jpg"
+        ],
+        "videoUrl": "https://www.youtube.com/embed/L939v80zU-c?si=FFbQ35xfp7xhO0b_",
+        "techs": [
+            "Java",
+            "ASP.NET Core",
+            "Android",
+            "C#",
+            "JWT",
+            "MSSQL",
+            "Redis",
+            "Azure",
+            "AWS S3",
+            "Mapster",
+            "Fluent Validation",
+            "Serilog",
+            "API",
+            "SMTP",
+            "Onion Architecture",
+            "CQRS Pattern"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "NovaStream v2",
+        "role": "Team Lead / Back End",
+        "url": "",
+        "status": "Completed",
+        "cover": "assets/images/projects/mobile/NovaStream v2/home.jpg",
+        "images": [
+            "assets/images/projects/mobile/NovaStream v2/home.jpg",
+            "assets/images/projects/mobile/NovaStream v2/settings.jpg"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "Java",
+            "ASP.NET Core",
+            "Android",
+            "C#",
+            "JWT",
+            "MSSQL",
+            "Azure",
+            "AWS S3",
+            "Mapster",
+            "Fluent Validation",
+            "Serilog",
+            "API",
+            "SMTP",
+            "Caching",
+            "Onion Architecture",
+            "CQRS Pattern"
+        ]
+    },
+    
+    {
+        "id": 1001,
+        "title": "eShop",
+        "role": "Full Stack Developer",
+        "url": "https://github.com/parvinaliyevv/eShop_API",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/eShop/swagger.png",
+        "images": [
+            "assets/images/projects/web/eShop/swagger.png",
+            "assets/images/projects/web/eShop/console.png",
+            "assets/images/projects/web/eShop/repository.png",
+            "assets/images/projects/web/eShop/storage.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "ASP.NET Core",
+            "API",
+            "JWT",
+            "MSSQL",
+            "EF Core",
+            "Azure Blob Storage",
+            "Onion Architecture",
+            "Mapster",
+            "Fluent Validation",
+            "CQRS",
+            "Repository Pattern",
+            "Serilog",
+            "Unit Testing",
+            "C#"
+        ]
+    },
+    {
+        "id": 1002,
+        "title": "eCommerce",
+        "role": "Full Stack Developer",
+        "url": "https://github.com/parvinaliyevv/eCommerce-MVC",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/eCommerce/home.png",
+        "images": [
+            "assets/images/projects/web/eCommerce/home.png",
+            "assets/images/projects/web/eCommerce/products.png",
+            "assets/images/projects/web/eCommerce/basket.png",
+            "assets/images/projects/web/eCommerce/login.png",
+            "assets/images/projects/web/eCommerce/admin.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "ASP.NET Core",
+            "MVC",
+            "Identity",
+            "MSSQL",
+            "EF Core",
+            "Razor Pages",
+            "C#"
+        ]
+    },
+    {
+        "id": 1003,
+        "title": "Puzzle",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Puzzle_jQuery/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Puzzle/hint.png",
+        "images": [
+            "assets/images/projects/web/Puzzle/show.png",
+            "assets/images/projects/web/Puzzle/level1.png",
+            "assets/images/projects/web/Puzzle/hint.png",
+            "assets/images/projects/web/Puzzle/level2.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS",
+            "jQuery",
+            "JavaScript"
+        ]
+    },
+    {
+        "id": 1004,
+        "title": "Quiz",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Quiz_jQuery/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Quiz/after.png",
+        "images": [
+            "assets/images/projects/web/Quiz/before.png",
+            "assets/images/projects/web/Quiz/after.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS",
+            "jQuery",
+            "JavaScript"
+        ]
+    },
+    {
+        "id": 1005,
+        "title": "KinoMonster",
+        "role": "Full Stack Developer",
+        "url": "https://github.com/parvinaliyevv/KinoMonster-ASP",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/KinoMonster/home.png",
+        "images": [
+            "assets/images/projects/web/KinoMonster/home.png",
+            "assets/images/projects/web/KinoMonster/footer.png",
+            "assets/images/projects/web/KinoMonster/movies.png",
+            "assets/images/projects/web/KinoMonster/rating.png",
+            "assets/images/projects/web/KinoMonster/contact.png"
+            
+        ],
+        "videoUrl": "",
+        "techs": [
+            "ASP.NET Core",
+            "MVC",
+            "C#",
+            "Razor Pages"
+        ]
+    },
+    {
+        "id": 1006,
+        "title": "Car CRUD",
+        "role": "Full Stack Developer",
+        "url": "https://github.com/parvinaliyevv/CRUD-Car_ASP",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/CarCRUD/home.png",
+        "images": [
+            "assets/images/projects/web/CarCRUD/home.png",
+            "assets/images/projects/web/CarCRUD/read.png",
+            "assets/images/projects/web/CarCRUD/create.png",
+            "assets/images/projects/web/CarCRUD/update.png",
+            "assets/images/projects/web/CarCRUD/delete.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "ASP.NET Core",
+            "MVC",
+            "MSSQL",
+            "EF Core",
+            "Razor Pages",
+            "C#"
+        ]
+    },
+    {
+        "id": 1007,
+        "title": "Ping Pong",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Ping-Pong_JavaScript/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Ping Pong/game.png",
+        "images": [
+            "assets/images/projects/web/Ping Pong/game.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ]
+    },
+    {
+        "id": 1008,
+        "title": "Medical",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Medical_Layout/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Medical/home.png",
+        "images": [
+            "assets/images/projects/web/Medical/home.png",
+            "assets/images/projects/web/Medical/about.png",
+            "assets/images/projects/web/Medical/mobile.jpg",
+            "assets/images/projects/web/Medical/features.png",
+            "assets/images/projects/web/Medical/contact.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS",
+            "Bootstrap"
+        ]
+    },
+    {
+        "id": 1009,
+        "title": "Fitness",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Fitness_Layout/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Fitness/home.png",
+        "images": [
+            "assets/images/projects/web/Fitness/home.png",
+            "assets/images/projects/web/Fitness/featured.png",
+            "assets/images/projects/web/Fitness/mobile.jpg",
+            "assets/images/projects/web/Fitness/services.png",
+            "assets/images/projects/web/Fitness/footer.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS"
+        ]
+    },
+    {
+        "id": 1010,
+        "title": "Polo 360",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Polo360_Layout/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Polo360/home.png",
+        "images": [
+            "assets/images/projects/web/Polo360/home.png",
+            "assets/images/projects/web/Polo360/news.png",
+            "assets/images/projects/web/Polo360/footer.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS"
+        ]
+    },
+    {
+        "id": 1011,
+        "title": "Breakout",
+        "role": "Full Stack Developer",
+        "url": "https://parvinaliyevv.github.io/Breakout_JavaScript/",
+        "status": "Completed",
+        "cover": "assets/images/projects/web/Breakout/game.png",
+        "images": [
+            "assets/images/projects/web/Breakout/game.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ]
+    },
+    
+    
+    {
+        "id": 2001,
+        "title": "NovaStream Admin",
+        "role": "Desktop Developer",
+        "url": "",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/NovaStream Admin/serials.png",
+        "images": [
+            "assets/images/projects/desktop/NovaStream Admin/serials.png",
+            "assets/images/projects/desktop/NovaStream Admin/login.png",
+            "assets/images/projects/desktop/NovaStream Admin/episodes.png",
+            "assets/images/projects/desktop/NovaStream Admin/soons.png",
+            "assets/images/projects/desktop/NovaStream Admin/edit.png",
+            "assets/images/projects/desktop/NovaStream Admin/movieactor.png",
+            "assets/images/projects/desktop/NovaStream Admin/actor.png",
+            "assets/images/projects/desktop/NovaStream Admin/wrong.png",
+            "assets/images/projects/desktop/NovaStream Admin/saved.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "MSSQL",
+            "EF Core",
+            "Azure Blob Storage",
+            "AWS S3",
+            "Dependency Injection",
+            "C#"
+        ]
+    },
+    {
+        "id": 2002,
+        "title": "File Sender",
+        "role": "Desktop Developer",
+        "url": "https://github.com/parvinaliyevv/FileSender_Network",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/File Sender/home.png",
+        "images": [
+            "assets/images/projects/desktop/File Sender/home.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "TCP",
+            "C#"
+        ]
+    },
+    {
+        "id": 2003,
+        "title": "Remote Controller",
+        "role": "Desktop Developer",
+        "url": "https://github.com/parvinaliyevv/RemoteController_Network",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/Remote Controller/home.png",
+        "images": [
+            "assets/images/projects/desktop/Remote Controller/home.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "TCP",
+            "C#"
+        ]
+    },
+    {
+        "id": 2004,
+        "title": "Screen Sharing",
+        "role": "Desktop Developer",
+        "url": "https://github.com/parvinaliyevv/ScreenSharing_Network",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/Screen Sharing/home.png",
+        "images": [
+            "assets/images/projects/desktop/Screen Sharing/home.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "UDP",
+            "TCP",
+            "C#"
+        ]
+    },
+    {
+        "id": 2005,
+        "title": "Minesweeper",
+        "role": "Desktop Developer",
+        "url": "https://github.com/parvinaliyevv/Minesweeper_WPF",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/Minesweeper/game.png",
+        "images": [
+            "assets/images/projects/desktop/Minesweeper/game.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "Recursion",
+            "C#"
+        ]
+    },
+    {
+        "id": 2006,
+        "title": "Predictive Text",
+        "role": "Desktop Developer",
+        "url": "https://github.com/parvinaliyevv/PredictiveText_System",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/Predictive Text/home.png",
+        "images": [
+            "assets/images/projects/desktop/Predictive Text/home.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "Prefix Tree",
+            "C#"
+        ]
+    },
+    {
+        "id": 2007,
+        "title": "EyeMedia",
+        "role": "Desktop Developer",
+        "url": "https://github.com/parvinaliyevv/EyeMedia_WPF",
+        "status": "Completed",
+        "cover": "assets/images/projects/desktop/EyeMedia/video.png",
+        "images": [
+            "assets/images/projects/desktop/EyeMedia/images.png",
+            "assets/images/projects/desktop/EyeMedia/image.png",
+            "assets/images/projects/desktop/EyeMedia/video.png"
+        ],
+        "videoUrl": "",
+        "techs": [
+            "WPF",
+            "MVVM",
+            "C#"
+        ]
+    }
+]

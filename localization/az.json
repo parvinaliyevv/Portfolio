@@ -1,0 +1,144 @@
+{
+    "pages": {
+        "home": {
+            "about": {
+                "title": "Hi, I'm Parvin Aliyev",
+                "description": "Mən backend proqramçısıyam. Tətbiqlərin arxitekturasını hazırlayıram, frontend və backend arasında səmərəli əlaqə qururam, həm komandada, həm də rəhbər vəzifədə səmərəli işləyə bilirəm. Veb, mobil, desktop və oyun tətbiqləri üçün server tərəfli həllər hazırlama təcrübəm var"
+            },
+            "featured": {
+                "title": "Seçilmiş Layihələr",
+                "description": "Son mobil tətbiqlərimlə tanış olun",
+                "projects": {
+                    "first": {
+                        "description": "Klassik Mafia masa oyununun mobil adaptasiyası, komandamız tərəfindən hazırlanıb. Tətbiq real-time TCP/UDP üzərindən client/server modeli istifadə edir və Actor və Onion arxitekturası üzərində qurulub. Bütün komponentlər asynchronously işləyir və race conditions-dan tam qorunur.\n\nOyunçular otaqlar yarada və ya mövcud olanlara qoşula, dostlarını dəvət edə və onlayn iştirakçılar toplaya bilərlər. Oyunda oyunçulara təsadüfi verilən geniş rol seçimi var. Oyun təcrübəsindən əlavə, istifadəçilər dost əlavə edə, onlarla söhbət edə, kontaktları idarə edə və ya silə, həmçinin profil və oyun parametrlərini fərdiləşdirə bilərlər"
+                    },
+                    "second": {
+                        "description": "Netflix-ə bənzər bir tətbiq, komandamız tərəfindən hazırlanıb. İstifadəçilər filmləri və serialları izləyə, favorilərə əlavə edə, janrlar, aktyorlar və ya başlıqlara görə axtarış edə və gələcək buraxılışlara baxa bilərlər. Profil parametrlərinə avatar, şifrə və digər şəxsi üstünlükləri dəyişmək daxildir. Seriallar üçün istifadəçilər mövsümləri və epizodları gəzə və treylerləri izləyə bilərlər.\n\nMəzmunu idarə etmək üçün admin paneli mövcuddur: filmləri və serialları əlavə etmək və ya silmək, platformanın bütün əsas aspektlərini idarə etmək"
+                    }
+                }
+            },
+            "technologies": {
+                "title": "Mənim Texnologiyalarım"
+            }
+        },
+        "projects": {
+            "title": "Layihələr",
+            "description": "İşlərimlə tanış olmaq üçün kateqoriya seçin"
+        }
+    },
+    "footer": {
+        "contact": {
+            "title": "Yeni çağırışlara və əməkdaşlığa hazıram",
+            "description": "İş təkliflərini müzakirə etməyə və maraqlı texniki layihələrdə əməkdaşlıq etməyə açığam. Müzakirəyə başlamaq üçün mənimlə əlaqə saxlayın"
+        },
+        "copyright": "Bütün hüquqlar qorunur"
+    },
+    "ui": {
+        "learnMore": "Daha çox öyrən",
+        "viewProjects": "Layihələrə bax",
+        "viewDetails": "Təfərrüatlara bax",
+        "mobileApp": "Mobil Tətbiq",
+        "mobileApps": "Mobil tətbiqlər",
+        "webApp": "Veb Tətbiq",
+        "webApps": "Veb tətbiqlər",
+        "desktopApp": "Desktop Tətbiq",
+        "desktopApps": "Desktop tətbiqlər",
+        "projectOverview": "Layihə icmalı",
+        "usedTechnologies": "İstifadə olunan texnologiyalar",
+        "projectDetails": "Layihənin detalları",
+        "role": "Rol",
+        "type": "Tip",
+        "url": "Link",
+        "status": "Status",
+        "open": "Keç",
+        "noUrl": "Mövcud deyil",
+        "completed": "Tamamlandı",
+        "testing": "Sınaq mərhələsindədir"
+    },
+    "projects": {
+        "1": {
+            "short": "Flutter və .NET Core üzərində Actor/Onion arxitekturası, Docker/Nginx tətbiqi və TCP/UDP şəbəkələşməsi ilə qurulmuş kross-platformalı real-time Mafia oyunu (iOS/Android)",
+            "description": "Mafia Classic komanda tərəfindən hazırlanmış klassik Mafia stolüstü oyununun mobil adaptasiyasıdır, layihə kross-platformalı Flutter freymvorku (iOS/Android üçün) üzərində qurulub. Server hissəsi .NET Core 10 (C#) ilə yaradılıb və VPS üzərində Docker (konteynerləşdirmə üçün) və Nginx (əks proxy kimi) istifadə edilərək yerləşdirilib. Layihə struktur üçün Onion Architecture və yüksək yüklü real-time qarşılıqlı əlaqələri emal etmək üçün Actor Architecture kimi qabaqcıl arxitekturaları TCP/UDP vasitəsilə nümayiş etdirir. Qeydiyyat və giriş JWT tokenləri ilə OAuth 2.0 (Google/Apple ID) vasitəsilə həyata keçirilir.\n\nLayihədə SOLID prinsipləri, həmçinin Repository, Strategy və Command patternləri aktiv şəkildə tətbiq olunur, Serilog ilə loglaşdırma kodun keyfiyyətinə və miqyaslana bilməsinə peşəkar yanaşmanı vurğulayır. Məlumatlar PostgreSQL-də saxlanılır. Oyunçular otaqlar yarada, geniş rol çeşidini idarə edə və sosial funksiyalardan (dostlar, çat) istifadə edə bilərlər."
+        },
+        "2": {
+            "short": "ASP.NET Core API, Onion/CQRS arxitekturası, JWT autentifikasiyası və Azure/AWS S3 inteqrasiyası ilə mobil striminq xidməti (Android/Java)",
+            "description": "NovaStream v1 iri striminq platformasının (Netflix) funksionallığını imitasiya edən komanda veb-layihəsidir. Müştəri tətbiqi Android üçün Java ilə realizə olunub və təhlükəsiz HTTPS ASP.NET Core API vasitəsilə backend ilə əlaqə qurur. Arxitektura Onion Architecture prinsipləri üzərində qurulub və CQRS Pattern istifadə edir. Tətbiq istifadəçilərə filmlərə/seriallara baxmağa, sevilən kontenti əlavə etməyə, janr/aktyor üzrə çevik axtarış etməyə və profili idarə etməyə (SMTP vasitəsilə parolun sıfırlanması daxil olmaqla) imkan verir.\n\nAutentifikasiya üçün JWT tokenləri (access/refresh) sistemi istifadə olunur. Məlumatlar MSSQL-də saxlanılır, yüksək sürətli keşləmə (caching) üçün isə Redis tətbiq olunur. Şəkillər Azure Blob Storage-da, videolar isə AWS S3-də saxlanılır. Layihə peşəkar inkişaf yanaşmalarını nümayiş etdirir: mapləmə üçün Mapster, məlumat yoxlaması üçün Fluent Validation və loglaşdırma üçün Serilog. Bütün kontentin idarə edilməsi ayrıca Desktop Admin Paneli vasitəsilə həyata keçirilir (desktop portfolio bölməsinə baxın)."
+        },
+        "3": {
+            "short": "Dublyaj və altyazı dəstəyi olan (Amazon Prime UI/UX) yenilənmiş striminq xidməti, Onion/CQRS arxitekturası üzərində qurulub",
+            "description": "NovaStream v2 əvvəlki mürəkkəb arxitekturasını qoruyub saxlayan, lakin UI/UX-i tamamilə yenilənmiş (indi Amazon Prime-a daha çox bənzəyir) striminq platformasının yenilənmiş versiyasıdır. Android üçün Java müştəri tətbiqi təhlükəsiz HTTPS ASP.NET Core API vasitəsilə backend ilə əlaqə qurur. Əsas yeni imkanlara qabaqcıl oxutma funksiyaları: video dublyajlarının və altyazıların (subtitles) dəstəyi daxildir.\n\nArxitektura Onion Architecture prinsipləri üzərində qurulub və CQRS Pattern istifadə edir. Autentifikasiya üçün JWT tokenləri sistemi tətbiq olunur. Məlumatlar MSSQL-də saxlanılır, keşləmə üçün isə Redis istifadə olunur. Media faylları Azure Blob Storage və AWS S3 vasitəsilə idarə olunur. Layihə Mapster, Fluent Validation və Serilog kimi peşəkar yanaşmaları nümayiş etdirir, kontentin idarə edilməsi isə ayrıca administrativ panel vasitəsilə həyata keçirilir."
+        },
+        "1001": {
+            "short": "Onion/CQRS arxitekturası, JWT autentifikasiyası və Azure Blob inteqrasiyası ilə ASP.NET Core üzərində qurulmuş miqyaslana bilən eCommerce API",
+            "description": "ASP.NET Core API üzərində qurulmuş veb-layihədir, Swagger vasitəsilə UI ilə təmin olunmuş eCommerce platforması üçün tam funksional backend rolunu oynayır. Arxitektura təmizlik, test edilə bilmə və dayanıqlılığı təmin etmək üçün CQRS və Repository Pattern istifadə edərək Onion Architecture prinsipləri üzərində qurulub. Əsas funksiyalar (kateqoriyalar, məhsullar, sifarişlər, müştərilər) və istifadəçi autentifikasiyası JWT və etibarlı heşləmə (SHA-256) vasitəsilə realizə olunub.\n\nLayihə Unit Testings və Serilog vasitəsilə loglaşdırma daxil olmaqla, kod keyfiyyətinə peşəkar yanaşmanı nümayiş etdirir. MSSQL ilə iş üçün EF Core istifadə edilir, media faylları üçün isə Azure Blob Storage inteqrasiya olunub. Məlumatların validasiyası Fluent Validation ilə, DTO və modellərin maplənməsi isə Mapster vasitəsilə həyata keçirilir, bu da miqyaslana bilən və təhlükəsiz API-lərin hazırlanması bacarıqlarını nümayiş etdirir."
+        },
+        "1002": {
+            "short": "Identity autentifikasiyası, rol idarəetməsi və admin CRUD paneli olan, ASP.NET Core MVC üzərində qurulmuş tam funksional eCommerce layihə",
+            "description": "ASP.NET Core MVC üzərində baza şablon dizaynı ilə qurulmuş, tipik eCommerce saytının funksionallığını simulyasiya edən veb-layihə. ASP.NET Core Identity istifadə edilərək etibarlı istifadəçi autentifikasiya və avtorizasiya sistemi realizə olunub. Layihə rol ayrımını nümayiş etdirir: müştəri girişi (məhsullara baxış, səbət, simulyasiya edilmiş alış) və admin panel (kateqoriyaların, məhsulların, şəkillərin və tag əlaqələrinin idarə edilməsi). Bütün məlumat bazası (MSSQL) ilə iş, o cümlədən rolların idarə edilməsi Entity Framework Core (EF Core) vasitəsilə həyata keçirilir."
+        },
+        "1003": {
+            "short": "İpucu funksiyası, hamar animasiyalar və iki çətinlik səviyyəsi ilə Vanilla JavaScript və jQuery üzərində qurulmuş brauzer pazl oyunu",
+            "description": "HTML, CSS, Vanilla JavaScript və jQuery istifadə edilərək realizə edilmiş, şəkli hissələrdən (pazllardan) yığmağa imkan verən brauzer oyunudur. Layihə təmiz dizaynı və stabil, problemsiz məntiqi nümayiş etdirir. İnteraktiv və səliqəli interfeys üçün iki çətinlik səviyyəsi, ipucu (hint) rejimi və hamar animasiyalar realizə olunub."
+        },
+        "1004": {
+            "short": "JSON-dan sualların dinamik yüklənməsi və vizual UX rəy funksiyası olan Vanilla JS/jQuery üzərində qurulmuş interaktiv viktorina",
+            "description": "HTML, CSS, Vanilla JavaScript və jQuery ilə realizə edilmiş interaktiv veb-viktorinadır. Layihə səliqəli dizaynı, jQuery-də hamar animasiyaları və intuitiv məntiqi ilə seçilir. Məzmunun çevikliyini təmin etmək üçün suallar dinamik olaraq JSON faylından yüklənir. İstifadəçi naviqasiya 'dots' vasitəsilə sualları istənilən ardıcıllıqla seçə bilər və cavabları göndərdikdən sonra düzgün və səhv variantlar UX rəng kodlaşdırması ilə göstərilir."
+        },
+        "1005": {
+            "short": "Razor Pages, marşrutlaşdırma və server strukturu bacarıqlarını nümayiş etdirən ASP.NET Core MVC üzərində qurulmuş veb-layihə",
+            "description": "Razor Pages istifadə edilməklə ASP.NET Core MVC üzərində hazırlanmış veb-layihə. Sayt sadə, təmiz dizaynı ilə seçilir və əsas bölmələri əhatə edir: Home, About, Ratings, Contact və s. Layihə MVC arxitekturası, marşrutlaşdırma (routing), Razor şablonları ilə işləmə və server tərəfində məzmunun təşkili bacarıqlarını nümayiş etdirir. Tətbiq yüngül və responsive-dir, əsas diqqət təmiz struktur və funksionallığa yönəlib."
+        },
+        "1006": {
+            "short": "MSSQL və Entity Framework Core ilə inteqrasiyanı nümayiş etdirən ASP.NET Core MVC üzərində qurulmuş tam CRUD tətbiqi",
+            "description": "Təmiz və rahat interfeysə malik ASP.NET Core MVC veb-layihəsidir, maşınlar haqqında məlumatlarla işləmənin tam dövrünü (CRUD) nümayiş etdirir: yaratmaq, oxumaq, yeniləmək və silmək. Bütün məlumatlar MSSQL bazasında saxlanılır və baza ilə qarşılıqlı əlaqə Entity Framework Core (EF Core) vasitəsilə realizə olunur. Layihə Razor Pages istifadə edərək client və server arasında qarşılıqlı əlaqəni təşkil etmək, EF Core ilə işləmək və strukturlaşdırılmış arxitekturanı təmin etmək bacarığını göstərir."
+        },
+        "1007": {
+            "short": "Topun fizikası və toqquşma məntiqi daxil olmaqla, Vanilla JavaScript-də realizə edilmiş iki nəfərlik Pong oyunu",
+            "description": "HTML, CSS və Vanilla JavaScript istifadə edilərək brauzerdə realizə edilmiş sadə və sürətli iki nəfərlik Pinq Ponq (Pong) oyunu. Toqquşmaların emalı, hesabın aparılması və topun dinamik əksolunma/sürət dəyişiklikləri daxil olmaqla bütün oyun məntiqi yalnız Vanilla JS üzərində qurulmuşdur. Oyun W/A/S/D və ox düymələri ilə idarə olunur."
+        },
+        "1008": {
+            "short": "Müasir dizayna malik, tamamilə Bootstrap freymvorku ilə realizə edilmiş adaptiv tək səhifəli veb-sayt",
+            "description": "Müasir dizayna malik, HTML və CSS istifadə edilərək hazırlanmış tək səhifəli statik veb-saytdır. Layihə təmiz, strukturlaşdırılmış kod yaratmaq və vizual cəlbedici interfeysi realizə etmək bacarığını nümayiş etdirir. Əsas cəhət, mobil və desktop cihazlarda tam adaptiv dizaynı təmin edən Bootstrap freymvorkunun istifadəsidir."
+        },
+        "1009": {
+            "short": "Müasir dizayna malik, HTML, CSS və Media Queries bacarıqlarını nümayiş etdirən adaptiv tək səhifəli veb-sayt",
+            "description": "Müasir dizayna malik, HTML və CSS istifadə edilərək hazırlanmış tək səhifəli statik veb-saytdır. Layihə təmiz, strukturlaşdırılmış kod yaratmaq və vizual cəlbedici interfeysi realizə etmək bacarığını nümayiş etdirir. Əsas cəhət, saytın mobil və desktop cihazlarda adaptiv görünüşünü təmin edən media queries istifadəsidir."
+        },
+        "1010": {
+            "short": "HTML və CSS ilə əsas veb-səhifə dizaynı bacarıqlarını nümayiş etdirən sadə tək səhifəli sayt",
+            "description": "HTML və CSS istifadə edilərək hazırlanmış tək səhifəli statik veb-saytdır. Bu layihə veb səhifənin dizaynının, strukturunun və CSS ilə stilizasiyasının əsas bacarıqlarını nümayiş etdirmək üçün nəzərdə tutulub."
+        },
+        "1011": {
+            "short": "Topun fizikasına və əsas oyun mexanikasına fokuslanaraq, Vanilla JavaScript-də tamamilə realizə edilmiş klassik Breakout arcade oyunu",
+            "description": "Breakout klassik arcade oyunu HTML və CSS istifadə edilməklə tamamilə Vanilla JavaScript üzərində realizə edilmişdir. Layihə topun hərəkət fizikasını, platforma idarəetməsini və bloklarla toqquşmaların aşkarlanmasını əhatə edən güclü client-side məntiqin hazırlanması bacarıqlarını nümayiş etdirir."
+        },
+        "2001": {
+            "short": "Azure/AWS inteqrasiyası, Dependency Injection və media platforması üçün mürəkkəb CRUD dəstəyi olan korporativ admin panel",
+            "description": "NovaStream mobil platformasının məzmununu idarə etmək üçün tam funksional administrativ panel kimi hazırlanmış C# və WPF desktop tətbiqi. Arxitektura korporativ etibarlılığı, miqyaslana bilənliyi (scalability) və sistemin asan dəstəklənməsini təmin etmək üçün MSSQL ilə işləyən Dependency Injection (DI) və EF Core tətbiqi ilə MVVM prinsipləri üzərində qurulub. Custom messagebox-larla tamamlanan interfeys inzibatçının işini maksimal dərəcədə rahatlaşdırmaq və sadələşdirmək üçün yaradılıb.\n\nLayihə filmlər, seriallar, janrlar, epizodlar, aktyorlar, rejissorlar və digər elementlər daxil olmaqla bütün əsas obyektlər üçün tam CRUD funksionallığını həyata keçirir, onların bütün mürəkkəb əlaqələrini emal edir və yüksək səviyyəli data validasiyasını təmin edir. Əsas funksionallığa media fayllarının Azure Blob Storage və AWS S3 bulud anbarlarına birbaşa yüklənməsi daxildir və bu proses dairəvi progress bar-lar vasitəsilə əyani şəkildə vizuallaşdırılır."
+        },
+        "2002": {
+            "short": "TCP protokolu vasitəsilə client və server arasında istənilən ölçüdə faylların etibarlı ötürülməsi sistemi",
+            "description": "C# dilində hazırlanmış, TCP protokolu üzərindən Client və Server arasında etibarlı fayl ötürülməsini həyata keçirən desktop tətbiq.\n\nLayihə Client/Server arxitekturası üzərində qurulub: müştəri (client) modulu məntiqin təmiz ayrılması və rahat interfeys üçün MVVM patterni ilə WPF-də, server hissəsi isə konsol tətbiqi kimi realizə olunub.\n\nTətbiq istənilən ölçüdə faylların ötürülməsini və server tərəfində saxlanılmasını təmin edərək, məlumat axınları (data streams) və TCP üzərindən şəbəkə bağlantıları ilə etibarlı işləmə bacarıqlarını nümayiş etdirir. İnterfeys istifadəçiyə faylları tez seçmək və göndərmə prosesini izləmək imkanı verir."
+        },
+        "2003": {
+            "short": "TCP bağlantısı vasitəsilə real vaxt rejimində proseslərin uzaqdan idarə edilməsi və PC aktivliyinin monitorinqi üçün alət",
+            "description": "C# və WPF ilə hazırlanmış, TCP protokolu və IP vasitəsilə başqa bir müştəri cihazını (client device) uzaqdan idarə etmək üçün nəzərdə tutulmuş desktop tətbiq.\n\nLayihə Client/Client arxitekturasını nümayiş etdirir, burada bir tətbiq idarəedici qovşaq, digəri isə əmrləri qəbul edən qovşaq kimi çıxış edir. Bu, uzaq maşındakı prosesləri real vaxt rejimində idarə etməyə, o cümlədən tətbiqləri işə salmağa (məsələn, Notepad), prosesləri dayandırmağa və aktivliyi izləməyə imkan verir.\n\nTəməlində məntiqin təmiz ayrılmasını və müasir, interaktiv interfeysi təmin edən MVVM patterni dayanır. Tətbiq müştərilər arasında əmrlərin işlənməsi və cavabların alınması daxil olmaqla, TCP üzərindən etibarlı şəbəkə qarşılıqlı əlaqəsini nümayiş etdirir."
+        },
+        "2004": {
+            "short": " Aşağı gecikməni təmin etmək üçün hibrid TCP/UDP ötürülməsindən istifadə edən real vaxt rejimli screen sharing tətbiqi",
+            "description": "Screen sharing funksiyasına bənzər şəkildə, server ekranının real vaxt rejimində uzaqdan göstərilməsi üçün C# və WPF ilə hazırlanmış desktop tətbiq.\n\nLayihə Client/Server arxitekturası üzərində qurulub. Client serverə IP vasitəsilə qoşulur və ekran görüntülərinin axın ötürülməsini (streaming) qəbul edir. Real vaxt rejimində səmərəli işləməni təmin etmək üçün şəbəkə qarşılıqlı əlaqəsində hibrid yanaşmadan istifadə olunur: TCP/UDP.\n\nTətbiq qrafik məlumatların axını, sıxılması (compression) və client tərəfində görüntülərin sürətli yenilənməsi ilə işləmə bacarıqlarını nümayiş etdirir. MVVM arxitekturası məntiqin təmiz ayrılmasını və uzaq iş masasını izləmək üçün müasir, rahat interfeysi təmin edir."
+        },
+        "2005": {
+            "short": "Rekursiya və animasiyalardan istifadə olunaraq WPF-də hazırlanmış klassik 'Minesweeper' oyununun tam funksional versiyası",
+            "description": "C# və WPF ilə hazırlanmış klassik 'Minesweeper' oyununun desktop realizasiyası. Oyun tam funksionallığı əhatə edir: bayraqlar, taymer, bomba sayğacı və çevik çətinlik səviyyələri (Easy, Normal, Hard, Custom).\n\nLayihə oyun məntiqinin istifadəçi interfeysindən (UI) təmiz şəkildə ayrılmasını təmin edən MVVM arxitektura patterninə əsaslanır və strukturlaşdırılmış həllər yaratmaq bacarığını nümayiş etdirir. Əsas mexanikanın, o cümlədən xana qruplarının açılması məntiqinin realizasiyası rekursiya tətbiq edilərək yerinə yetirilmişdir. Oyun animasiyalar, səs effektləri və qələbə və ya məğlubiyyət zamanı açılan popup pəncərələrlə zənginləşdirilərək tam oyun təcrübəsi yaradır."
+        },
+        "2006": {
+            "short": "Ani mətn təxmini üçün Prefix Tree (Trie) alqoritmini realizə edən T9 klaviatura simulyatoru",
+            "description": "C# və WPF ilə hazırlanmış, klassik düyməli telefonlara xas olan mətn təxmin etmə (T9) funksiyasını imitasiya və realizə edən desktop tətbiq.\n\nLayihə Prefix Tree (Trie) məlumat strukturunun realizasiyası və nümayişinə fokuslanıb. Bu struktur mətn yığıldıqca sürətli axtarış və söz təklifləri üçün istifadə olunur. Düymələr basıldıqda sistem ağacda saxlanılan sözlərə əsaslanaraq avtomatik olaraq mümkün variantları yaradır və təklif edir.\n\nTəməlində təmiz, strukturlaşdırılmış və dayanıqlı arxitekturanı təmin edən MVVM patterni dayanır. Nokia üslubunda hazırlanmış interfeys T9 alqoritminin işini əyani və interaktiv şəkildə nümayiş etdirir."
+        },
+        "2007": {
+            "short": "WPF və MVVM arxitekturası ilə hazırlanmış, mobil qalereya üslublu interfeysə malik desktop multimedia meneceri",
+            "description": "C# və WPF istifadə edilərək hazırlanmış, multimedia məzmununun idarə olunması üçün nəzərdə tutulmuş desktop tətbiq. Tətbiq istifadəçilərə şəkilləri və videoları ayrı bir kataloqa əlavə etməyə və sonra onları rahat bir qalereyada nəzərdən keçirməyə imkan verir.\n\nLayihə MVVM arxitektura patterninə əsaslanır. Bu həll, kodun təşkili və məntiqin istifadəçi interfeysindən (UI) ayrılmasını təmin etmək bacarıqlarını nümayiş etdirir ki, bu da dayanıqlı desktop həllərinin yaradılması üçün əsasdır."
+        }
+    }
+}
